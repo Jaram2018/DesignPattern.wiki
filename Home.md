@@ -6,4 +6,4 @@
 
 ## 3주차
 ### Abstract Factory Pattern
-[자료](DesignPattern/Abstract Factory Pattern.pdf)
+[자료](https://github.com/Jaram2018/DesignPattern/Abstract Factory Pattern.pdf)
