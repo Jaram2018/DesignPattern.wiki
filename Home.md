@@ -6,3 +6,4 @@
 
 ## 3주차
 ### Abstract Factory Pattern
+[자료](DesignPattern/Abstract Factory Pattern.pdf)
